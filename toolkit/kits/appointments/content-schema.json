@@ -1,0 +1,253 @@
+{
+  "$schema": "content-schema",
+  "kit": "appointments",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "phone": "",
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": [
+      { "days": "Monday - Friday", "hours": "9:00 AM - 5:00 PM" },
+      { "days": "Saturday", "hours": "9:00 AM - 2:00 PM" },
+      { "days": "Sunday", "hours": "Closed" }
+    ],
+    "serviceArea": [],
+    "yearEstablished": "",
+    "bookingUrl": "",
+    "bookingSystem": "",
+    "insuranceAccepted": [],
+    "specialties": [],
+    "languages": []
+  },
+  "team": [
+    {
+      "name": "",
+      "title": "",
+      "credentials": "",
+      "bio": "",
+      "specialties": [],
+      "image": ""
+    }
+  ],
+  "appointmentTypes": [
+    {
+      "name": "",
+      "duration": "",
+      "description": "",
+      "price": "",
+      "category": ""
+    }
+  ],
+  "brand": {
+    "primaryColor": "#5B9A8B",
+    "secondaryColor": "#3D7B6F",
+    "accentColor": "#E8A87C",
+    "bgLight": "#FAFAF8",
+    "bgSurface": "#FFFFFF",
+    "bgDark": "#1A2332",
+    "bgDarkSurface": "#243044",
+    "textDark": "#1F2937",
+    "textMuted": "#6B7280",
+    "textLight": "#F9FAFB",
+    "fontHeading": "DM Sans",
+    "fontBody": "Inter",
+    "logoUrl": "",
+    "faviconUrl": ""
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "secondaryCtaText": "",
+        "secondaryCtaLink": "",
+        "heroImage": ""
+      },
+      "servicesOverview": [
+        {
+          "icon": "",
+          "title": "",
+          "description": "",
+          "link": ""
+        }
+      ],
+      "whyChooseUs": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "",
+          "service": "",
+          "text": "",
+          "rating": 5
+        }
+      ]
+    },
+    "services": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "serviceCards": [
+        {
+          "name": "",
+          "category": "",
+          "description": "",
+          "image": "",
+          "duration": "",
+          "price": "",
+          "bookingLink": ""
+        }
+      ],
+      "pricingTable": [
+        {
+          "category": "",
+          "items": [
+            {
+              "name": "",
+              "duration": "",
+              "price": "",
+              "description": ""
+            }
+          ]
+        }
+      ]
+    },
+    "booking": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "bookingInfo": {
+        "headline": "",
+        "description": "",
+        "bookingUrl": "",
+        "bookingCtaText": "",
+        "bookingPhone": "",
+        "bookingInstructions": "",
+        "newPatientInfo": "",
+        "cancellationPolicy": ""
+      },
+      "hours": {
+        "headline": "",
+        "schedule": [
+          { "days": "", "hours": "" }
+        ],
+        "holidayNote": ""
+      },
+      "insuranceInfo": {
+        "headline": "",
+        "description": "",
+        "acceptedProviders": [],
+        "paymentMethods": [],
+        "financingAvailable": false,
+        "financingNote": ""
+      }
+    },
+    "reviews": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "testimonialsGrid": [
+        {
+          "name": "",
+          "service": "",
+          "text": "",
+          "rating": 5,
+          "date": "",
+          "source": ""
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "formAction": "",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "service",
+          "label": "Service Interested In",
+          "type": "select",
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "preferred_date",
+          "label": "Preferred Date",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "preferred_time",
+          "label": "Preferred Time",
+          "type": "select",
+          "required": false,
+          "options": ["Morning", "Afternoon", "Evening"]
+        },
+        {
+          "name": "new_patient",
+          "label": "Are you a new patient/client?",
+          "type": "select",
+          "required": false,
+          "options": ["Yes", "No"]
+        },
+        {
+          "name": "message",
+          "label": "Anything else we should know?",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "mapEmbed": {
+        "embedUrl": "",
+        "directionsLink": ""
+      }
+    }
+  },
+  "seo": {
+    "siteTitle": "",
+    "titleSuffix": "",
+    "metaDescription": "",
+    "ogImage": "",
+    "schemaType": "LocalBusiness",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "google": "",
+      "yelp": ""
+    }
+  }
+}

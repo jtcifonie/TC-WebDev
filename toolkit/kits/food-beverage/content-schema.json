@@ -1,0 +1,272 @@
+{
+  "$schema": "content-schema",
+  "kit": "food-beverage",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "type": "",
+    "phone": "",
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": {
+      "dineIn": [
+        { "days": "Monday - Thursday", "hours": "11:00 AM - 9:00 PM" },
+        { "days": "Friday - Saturday", "hours": "11:00 AM - 10:00 PM" },
+        { "days": "Sunday", "hours": "10:00 AM - 8:00 PM" }
+      ],
+      "delivery": [
+        { "days": "Monday - Thursday", "hours": "11:30 AM - 8:30 PM" },
+        { "days": "Friday - Saturday", "hours": "11:30 AM - 9:30 PM" },
+        { "days": "Sunday", "hours": "12:00 PM - 7:30 PM" }
+      ],
+      "happyHour": "",
+      "brunchHours": ""
+    },
+    "reservationLink": "",
+    "deliveryPlatforms": [
+      {
+        "name": "",
+        "url": ""
+      }
+    ],
+    "onlineOrderingUrl": "",
+    "yearEstablished": ""
+  },
+  "brand": {
+    "primaryColor": "#5C3D2E",
+    "secondaryColor": "#8B5E3C",
+    "accentColor": "#D4763C",
+    "bgDark": "#1A1210",
+    "bgSurface": "#2A211C",
+    "textLight": "#FAF6F2",
+    "textMuted": "#B5A89F",
+    "fontHeading": "DM Serif Display",
+    "fontBody": "Inter",
+    "logoUrl": "",
+    "faviconUrl": ""
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "secondaryCtaText": "",
+        "secondaryCtaLink": "",
+        "backgroundImage": ""
+      },
+      "featuredItems": [
+        {
+          "name": "",
+          "description": "",
+          "image": "",
+          "price": "",
+          "tag": ""
+        }
+      ],
+      "aboutPreview": {
+        "headline": "",
+        "paragraph": "",
+        "image": "",
+        "ctaText": "",
+        "ctaLink": ""
+      },
+      "testimonials": [
+        {
+          "name": "",
+          "platform": "",
+          "text": "",
+          "rating": 5
+        }
+      ],
+      "hoursLocation": {
+        "headline": "",
+        "mapEmbedUrl": "",
+        "parkingNote": ""
+      }
+    },
+    "menu": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "categories": [
+        {
+          "name": "",
+          "description": "",
+          "image": "",
+          "items": [
+            {
+              "name": "",
+              "description": "",
+              "price": "",
+              "dietaryTags": [],
+              "spiceLevel": "",
+              "image": "",
+              "featured": false
+            }
+          ]
+        }
+      ],
+      "dietaryTagOptions": [
+        "vegetarian",
+        "vegan",
+        "gluten-free",
+        "dairy-free",
+        "nut-free",
+        "keto",
+        "organic",
+        "locally-sourced",
+        "house-made",
+        "spicy",
+        "raw",
+        "sugar-free"
+      ],
+      "specials": [
+        {
+          "name": "",
+          "description": "",
+          "price": "",
+          "availability": "",
+          "image": ""
+        }
+      ],
+      "events": [
+        {
+          "name": "",
+          "description": "",
+          "schedule": "",
+          "image": ""
+        }
+      ],
+      "menuNote": ""
+    },
+    "about": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "story": {
+        "headline": "",
+        "paragraphs": [],
+        "image": ""
+      },
+      "team": [
+        {
+          "name": "",
+          "role": "",
+          "bio": "",
+          "image": ""
+        }
+      ],
+      "values": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "gallery": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "categories": ["food", "drinks", "interior", "events", "team"],
+      "images": [
+        {
+          "src": "",
+          "alt": "",
+          "category": ""
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "formAction": "",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": false
+        },
+        {
+          "name": "inquiry_type",
+          "label": "What can we help with?",
+          "type": "select",
+          "required": false,
+          "options": [
+            "General Inquiry",
+            "Reservation",
+            "Catering / Private Events",
+            "Feedback",
+            "Partnership / Wholesale",
+            "Press"
+          ]
+        },
+        {
+          "name": "party_size",
+          "label": "Party Size",
+          "type": "number",
+          "required": false
+        },
+        {
+          "name": "preferred_date",
+          "label": "Preferred Date",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "message",
+          "label": "Your Message",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "mapEmbedUrl": "",
+      "deliveryInfo": {
+        "headline": "",
+        "description": "",
+        "radius": "",
+        "minimumOrder": "",
+        "deliveryFee": ""
+      }
+    }
+  },
+  "seo": {
+    "siteTitle": "",
+    "titleSuffix": "",
+    "metaDescription": "",
+    "ogImage": "",
+    "schemaType": "Restaurant",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "yelp": "",
+      "google": "",
+      "tiktok": ""
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "appointments",
+  "name": "Appointments & Booking",
+  "description": "For appointment-based businesses like salons, dentists, chiropractors, veterinarians, therapists, spas, barbers, and medical offices",
+  "targetBusinesses": [
+    "salon",
+    "barbershop",
+    "dentist",
+    "chiropractor",
+    "veterinarian",
+    "therapist",
+    "spa",
+    "medical office",
+    "optometrist",
+    "dermatologist",
+    "physical therapist",
+    "massage therapist",
+    "acupuncturist",
+    "counselor"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        "hero",
+        "services-overview",
+        "why-choose-us",
+        "testimonials",
+        "cta"
+      ]
+    },
+    {
+      "file": "services.html",
+      "title": "Services",
+      "sections": [
+        "page-hero",
+        "service-cards",
+        "pricing-table",
+        "cta"
+      ]
+    },
+    {
+      "file": "booking.html",
+      "title": "Booking",
+      "sections": [
+        "page-hero",
+        "booking-info",
+        "hours",
+        "insurance-info"
+      ]
+    },
+    {
+      "file": "reviews.html",
+      "title": "Reviews",
+      "sections": [
+        "page-hero",
+        "testimonials-grid",
+        "cta"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact",
+      "sections": [
+        "page-hero",
+        "contact-form",
+        "map-embed",
+        "hours"
+      ]
+    }
+  ],
+  "designGuidelines": {
+    "tone": "Welcoming, clean, and calming. Professional yet approachable. Clients should feel at ease immediately.",
+    "imagery": "Warm, inviting photos of the space, team, or treatments. Lifestyle imagery that conveys comfort and care. Avoid clinical or sterile-looking stock photos.",
+    "colorAdvice": "Soft, calming palettes work well — muted teals, sage greens, warm taupes, or lavender. A warm accent (coral, gold) adds personality. Light backgrounds feel open and clean; dark backgrounds suit premium or spa-like businesses."
+  }
+}

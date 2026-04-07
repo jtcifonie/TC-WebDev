@@ -1,0 +1,77 @@
+{
+  "id": "professional",
+  "name": "Professional Services",
+  "description": "For agencies, consultants, lawyers, accountants, and professional service providers",
+  "targetBusinesses": [
+    "web agency",
+    "marketing agency",
+    "consultant",
+    "lawyer",
+    "accountant",
+    "financial advisor",
+    "insurance agent",
+    "real estate agent",
+    "architect",
+    "engineer"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        "hero",
+        "services-overview",
+        "trust-signals",
+        "process-steps",
+        "testimonials",
+        "cta"
+      ]
+    },
+    {
+      "file": "services.html",
+      "title": "Services",
+      "sections": [
+        "page-hero",
+        "packages",
+        "maintenance-tiers",
+        "process-steps",
+        "faq"
+      ]
+    },
+    {
+      "file": "about.html",
+      "title": "About",
+      "sections": [
+        "page-hero",
+        "story",
+        "approach",
+        "values",
+        "cta"
+      ]
+    },
+    {
+      "file": "portfolio.html",
+      "title": "Portfolio",
+      "sections": [
+        "page-hero",
+        "case-studies",
+        "cta"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact",
+      "sections": [
+        "page-hero",
+        "contact-form",
+        "direct-contact",
+        "service-area"
+      ]
+    }
+  ],
+  "designGuidelines": {
+    "tone": "Confident, approachable expert. Not corporate or stuffy.",
+    "imagery": "Clean abstract patterns, geometric shapes, or professional photography. Avoid stock photo clichés.",
+    "colorAdvice": "Greens and deep blues suggest trust and growth. A warm accent (amber, gold) adds energy. Dark backgrounds convey sophistication."
+  }
+}

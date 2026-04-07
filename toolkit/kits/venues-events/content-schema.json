@@ -1,0 +1,278 @@
+{
+  "$schema": "content-schema",
+  "kit": "venues-events",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "phone": "",
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": [
+      { "days": "Monday - Friday", "hours": "9:00 AM - 9:00 PM" },
+      { "days": "Saturday - Sunday", "hours": "8:00 AM - 11:00 PM" }
+    ],
+    "yearEstablished": "",
+    "eventTypesHosted": [],
+    "availabilityCalendarUrl": "",
+    "virtualTourUrl": ""
+  },
+  "brand": {
+    "primaryColor": "#8B6F4E",
+    "secondaryColor": "#5C4A32",
+    "accentColor": "#C9A96E",
+    "bgDark": "#1A1714",
+    "bgSurface": "#2A2520",
+    "textLight": "#FAF8F5",
+    "textMuted": "#B0A89E",
+    "fontHeading": "DM Sans",
+    "fontBody": "Inter",
+    "logoUrl": "",
+    "faviconUrl": ""
+  },
+  "spaces": [
+    {
+      "name": "",
+      "slug": "",
+      "description": "",
+      "capacitySeated": null,
+      "capacityStanding": null,
+      "capacityTheater": null,
+      "capacityBanquet": null,
+      "dimensions": {
+        "lengthFt": null,
+        "widthFt": null,
+        "sqFt": null,
+        "ceilingHeightFt": null
+      },
+      "features": [],
+      "images": [],
+      "floorPlanUrl": ""
+    }
+  ],
+  "amenities": [
+    {
+      "icon": "",
+      "name": "",
+      "description": ""
+    }
+  ],
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "secondaryCtaText": "",
+        "secondaryCtaLink": "",
+        "backgroundImage": ""
+      },
+      "spacesOverview": [
+        {
+          "name": "",
+          "shortDescription": "",
+          "image": "",
+          "capacity": "",
+          "link": ""
+        }
+      ],
+      "amenitiesHighlights": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "",
+          "eventType": "",
+          "date": "",
+          "text": "",
+          "image": ""
+        }
+      ],
+      "cta": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "backgroundImage": ""
+      }
+    },
+    "spaces": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "spaceCards": [
+        {
+          "spaceRef": "",
+          "highlightFeatures": [],
+          "startingPrice": "",
+          "ctaText": "",
+          "ctaLink": ""
+        }
+      ],
+      "capacityInfo": {
+        "headline": "",
+        "description": "",
+        "comparisonNote": ""
+      },
+      "amenitiesList": {
+        "headline": "",
+        "categories": [
+          {
+            "name": "",
+            "items": []
+          }
+        ]
+      }
+    },
+    "gallery": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "galleryGrid": {
+        "categories": [
+          {
+            "name": "",
+            "images": [
+              {
+                "src": "",
+                "alt": "",
+                "caption": ""
+              }
+            ]
+          }
+        ]
+      },
+      "virtualTour": {
+        "headline": "",
+        "description": "",
+        "tourUrl": "",
+        "thumbnailImage": ""
+      }
+    },
+    "pricing": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "packages": [
+        {
+          "name": "",
+          "price": "",
+          "priceNote": "",
+          "duration": "",
+          "description": "",
+          "includes": [],
+          "spaceRef": "",
+          "ctaText": "",
+          "featured": false
+        }
+      ],
+      "addOns": [
+        {
+          "name": "",
+          "price": "",
+          "description": ""
+        }
+      ],
+      "faq": [
+        {
+          "question": "",
+          "answer": ""
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "formAction": "",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": false
+        },
+        {
+          "name": "event_type",
+          "label": "Event Type",
+          "type": "select",
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "event_date",
+          "label": "Preferred Date",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "guest_count",
+          "label": "Estimated Guest Count",
+          "type": "number",
+          "required": false
+        },
+        {
+          "name": "space_interest",
+          "label": "Space of Interest",
+          "type": "select",
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "message",
+          "label": "Tell us about your event",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "availabilityNote": "",
+      "mapEmbed": {
+        "embedUrl": "",
+        "directionsUrl": ""
+      },
+      "hours": {
+        "officeHours": "",
+        "eventHours": "",
+        "note": ""
+      }
+    }
+  },
+  "seo": {
+    "siteTitle": "",
+    "titleSuffix": "",
+    "metaDescription": "",
+    "ogImage": "",
+    "schemaType": "EventVenue",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "pinterest": "",
+      "google": ""
+    }
+  }
+}

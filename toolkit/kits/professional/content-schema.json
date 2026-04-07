@@ -1,0 +1,208 @@
+{
+  "$schema": "content-schema",
+  "kit": "professional",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "phone": "",
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": [
+      { "days": "Monday - Friday", "hours": "9:00 AM - 5:00 PM" }
+    ],
+    "serviceArea": [],
+    "yearEstablished": ""
+  },
+  "brand": {
+    "primaryColor": "#16A34A",
+    "secondaryColor": "#15803D",
+    "accentColor": "#F59E0B",
+    "bgDark": "#111827",
+    "bgSurface": "#1F2937",
+    "textLight": "#F9FAFB",
+    "textMuted": "#9CA3AF",
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "logoUrl": "",
+    "faviconUrl": ""
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "secondaryCtaText": "",
+        "secondaryCtaLink": ""
+      },
+      "servicesOverview": [
+        {
+          "icon": "",
+          "title": "",
+          "description": "",
+          "link": ""
+        }
+      ],
+      "trustSignals": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ],
+      "processSteps": [
+        {
+          "title": "",
+          "description": ""
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "",
+          "business": "",
+          "text": ""
+        }
+      ]
+    },
+    "services": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "packages": [
+        {
+          "name": "",
+          "price": "",
+          "priceNote": "",
+          "description": "",
+          "features": [],
+          "ctaText": "",
+          "featured": false
+        }
+      ],
+      "maintenanceTiers": [
+        {
+          "name": "",
+          "price": "",
+          "priceNote": "",
+          "features": [],
+          "featured": false
+        }
+      ],
+      "faq": [
+        {
+          "question": "",
+          "answer": ""
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "story": {
+        "headline": "",
+        "paragraphs": [],
+        "image": ""
+      },
+      "approach": {
+        "headline": "",
+        "description": "",
+        "points": [
+          {
+            "title": "",
+            "description": ""
+          }
+        ]
+      },
+      "values": [
+        {
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "portfolio": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "caseStudies": [
+        {
+          "title": "",
+          "category": "",
+          "description": "",
+          "image": "",
+          "link": ""
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "formAction": "",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": false
+        },
+        {
+          "name": "business_type",
+          "label": "Business Type",
+          "type": "select",
+          "required": false,
+          "options": []
+        },
+        {
+          "name": "current_website",
+          "label": "Current Website URL",
+          "type": "url",
+          "required": false
+        },
+        {
+          "name": "message",
+          "label": "Tell us about your project",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "serviceAreaDescription": ""
+    }
+  },
+  "seo": {
+    "siteTitle": "",
+    "titleSuffix": "",
+    "metaDescription": "",
+    "ogImage": "",
+    "schemaType": "ProfessionalService",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "google": ""
+    }
+  }
+}

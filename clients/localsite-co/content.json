@@ -1,0 +1,331 @@
+{
+  "kit": "professional",
+  "business": {
+    "name": "LocalSite Co",
+    "tagline": "Websites that work as hard as you do",
+    "phone": "(555) 000-0000",
+    "email": "hello@localsite.co",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": [
+      { "days": "Monday – Friday", "hours": "9:00 AM – 5:00 PM" }
+    ],
+    "serviceArea": ["Local businesses"],
+    "yearEstablished": "2026"
+  },
+  "brand": {
+    "primaryColor": "#16A34A",
+    "secondaryColor": "#15803D",
+    "accentColor": "#F59E0B",
+    "bgDark": "#0A0F1C",
+    "bgSurface": "#131B2E",
+    "bgCard": "#1A2340",
+    "textLight": "#F1F5F9",
+    "textMuted": "#94A3B8",
+    "borderColor": "rgba(148, 163, 184, 0.1)",
+    "fontHeading": "Inter",
+    "fontBody": "Inter"
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "Your business deserves a website that actually works.",
+        "subheadline": "We build fast, beautiful websites for local businesses — no bloat, no monthly surprises, no waiting months to launch.",
+        "ctaText": "See Our Packages",
+        "ctaLink": "services.html",
+        "secondaryCtaText": "Get in Touch",
+        "secondaryCtaLink": "contact.html"
+      },
+      "servicesOverview": [
+        {
+          "icon": "⚡",
+          "title": "Starter",
+          "price": "$299",
+          "description": "A clean one-page site that gets you online and looking professional. Perfect for businesses just starting out.",
+          "link": "services.html"
+        },
+        {
+          "icon": "🚀",
+          "title": "Standard",
+          "price": "$499",
+          "description": "A full 5-page website with gallery, SEO optimization, and everything you need to stand out locally.",
+          "link": "services.html"
+        },
+        {
+          "icon": "💎",
+          "title": "Pro",
+          "price": "$799",
+          "description": "Custom design, priority support, and professional copywriting. The complete package for businesses ready to grow.",
+          "link": "services.html"
+        }
+      ],
+      "trustSignals": [
+        {
+          "icon": "📱",
+          "title": "Mobile-First",
+          "description": "Every site looks great on phones, tablets, and desktops."
+        },
+        {
+          "icon": "🔍",
+          "title": "SEO Ready",
+          "description": "Built-in search optimization so customers can find you."
+        },
+        {
+          "icon": "⚡",
+          "title": "Lightning Fast",
+          "description": "No bloated page builders. Clean code that loads instantly."
+        },
+        {
+          "icon": "🛡️",
+          "title": "Owned by You",
+          "description": "Your site, your code. No vendor lock-in or hidden fees."
+        }
+      ],
+      "processSteps": [
+        {
+          "title": "Tell Us About Your Business",
+          "description": "We start with a quick conversation about your business, your customers, and what you need from your website."
+        },
+        {
+          "title": "We Build It",
+          "description": "Using your content and our expertise, we craft a custom website tailored to your business — fast."
+        },
+        {
+          "title": "Review & Refine",
+          "description": "You review the site, we make adjustments. No limit on revisions until you're happy."
+        },
+        {
+          "title": "Launch",
+          "description": "We handle hosting, DNS, and deployment. Your new site goes live and starts working for you."
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "Your Name Here",
+          "business": "Local Business",
+          "text": "Our first client testimonial will go here. We're just getting started — be our first success story."
+        }
+      ]
+    },
+    "services": {
+      "hero": {
+        "headline": "Simple Pricing, Real Results",
+        "subheadline": "No hidden fees, no long-term contracts. Pick a package, get a website."
+      },
+      "packages": [
+        {
+          "name": "Starter",
+          "price": "$299",
+          "priceNote": "one-time",
+          "description": "Get online fast with a clean, professional single-page site.",
+          "features": [
+            "Single-page responsive website",
+            "Mobile-optimized design",
+            "Contact form",
+            "Basic SEO setup",
+            "Google Business Profile guidance",
+            "1 round of revisions",
+            "Delivered in 3-5 days"
+          ],
+          "ctaText": "Get Started",
+          "featured": false
+        },
+        {
+          "name": "Standard",
+          "price": "$499",
+          "priceNote": "one-time",
+          "description": "The full package for businesses that want to stand out.",
+          "features": [
+            "5-page responsive website",
+            "Custom color scheme & typography",
+            "Photo gallery or portfolio page",
+            "Contact form with smart routing",
+            "Full SEO optimization",
+            "Google Business Profile setup",
+            "Schema markup for local search",
+            "2 rounds of revisions",
+            "Delivered in 5-7 days"
+          ],
+          "ctaText": "Most Popular",
+          "featured": true
+        },
+        {
+          "name": "Pro",
+          "price": "$799",
+          "priceNote": "one-time",
+          "description": "Premium design and content for businesses ready to grow.",
+          "features": [
+            "Everything in Standard",
+            "Custom page design & layout",
+            "Professional copywriting",
+            "Priority build (3-5 day delivery)",
+            "Social media integration",
+            "Analytics setup (Google Analytics)",
+            "Unlimited revisions",
+            "30-day post-launch support"
+          ],
+          "ctaText": "Go Pro",
+          "featured": false
+        }
+      ],
+      "maintenanceTiers": [
+        {
+          "name": "Hosting Only",
+          "price": "$25",
+          "priceNote": "/month",
+          "features": [
+            "Fast, reliable hosting",
+            "SSL certificate included",
+            "Uptime monitoring",
+            "Daily backups",
+            "Email support"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Basic Care",
+          "price": "$50",
+          "priceNote": "/month",
+          "features": [
+            "Everything in Hosting",
+            "Monthly content updates (text & images)",
+            "Performance optimization",
+            "Security monitoring",
+            "Priority email support"
+          ],
+          "featured": true
+        },
+        {
+          "name": "Active Growth",
+          "price": "$75",
+          "priceNote": "/month",
+          "features": [
+            "Everything in Basic Care",
+            "Monthly SEO report",
+            "Blog post or content addition",
+            "Google Business Profile management",
+            "Quarterly strategy call",
+            "Phone support"
+          ],
+          "featured": false
+        }
+      ],
+      "faq": [
+        {
+          "question": "How long does it take to build my website?",
+          "answer": "Most sites are delivered within 3-7 business days depending on the package. Pro packages with custom copywriting may take slightly longer."
+        },
+        {
+          "question": "Do I own my website?",
+          "answer": "Yes, 100%. You own the code, the content, and the domain. If you ever want to move to a different host, you take everything with you."
+        },
+        {
+          "question": "What if I already have a website?",
+          "answer": "We'll review your current site, keep what works, and rebuild everything else from scratch. You get a modern, fast site without losing your existing content or search rankings."
+        },
+        {
+          "question": "Do I need to provide content and photos?",
+          "answer": "It helps, but it's not required. Our Starter and Standard packages work with whatever you have. The Pro package includes professional copywriting."
+        },
+        {
+          "question": "Can I make changes after the site launches?",
+          "answer": "Absolutely. With any maintenance plan, we handle updates for you. Without a plan, we offer one-off updates at a fair hourly rate."
+        },
+        {
+          "question": "What about my domain name?",
+          "answer": "If you already have a domain, we'll connect it to your new site. If you need one, we'll help you pick and register the perfect domain."
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "headline": "Built Different",
+        "subheadline": "We're a local web agency that believes every small business deserves a great website."
+      },
+      "story": {
+        "headline": "Why We Started",
+        "paragraphs": [
+          "We looked around our town and saw the same thing everywhere — great businesses with terrible websites. Outdated designs, broken links, pages that take forever to load on a phone. These businesses are the backbone of our community, and they deserve better.",
+          "So we built something different. An agency that uses modern tools to deliver high-quality websites at prices small businesses can actually afford. No bloated page builders. No monthly surprises. Just clean, fast, beautiful sites that work.",
+          "We keep things simple because your website should be simple — for you and for your customers."
+        ]
+      },
+      "approach": {
+        "headline": "How We Work",
+        "description": "We use cutting-edge tools and modern web standards to build sites faster and better than traditional agencies — and pass the savings on to you.",
+        "points": [
+          {
+            "title": "Clean Code, Not Page Builders",
+            "description": "No WordPress plugins, no Wix drag-and-drop. Hand-crafted HTML and CSS that loads fast and works everywhere."
+          },
+          {
+            "title": "Speed Is a Feature",
+            "description": "Your site loads in under 2 seconds. That means better search rankings, lower bounce rates, and happier customers."
+          },
+          {
+            "title": "Built for Local Search",
+            "description": "Every site comes with structured data, meta tags, and Google Business integration to help customers find you."
+          }
+        ]
+      },
+      "values": [
+        {
+          "title": "Quality",
+          "description": "Every site we build meets the same standard — fast, accessible, and beautiful on every device."
+        },
+        {
+          "title": "Transparency",
+          "description": "Flat pricing, no hidden fees, no long-term contracts. You always know what you're paying for."
+        },
+        {
+          "title": "Speed",
+          "description": "Most sites launch within a week. We respect your time and move fast."
+        },
+        {
+          "title": "Community",
+          "description": "We're local too. When local businesses thrive, our whole community benefits."
+        }
+      ]
+    },
+    "portfolio": {
+      "hero": {
+        "headline": "Our Work",
+        "subheadline": "Real websites we've built for real local businesses."
+      },
+      "caseStudies": [
+        {
+          "title": "Coming Soon",
+          "category": "Your business could be here",
+          "description": "We're just getting started. Be one of our first clients and get featured in our portfolio.",
+          "image": "",
+          "link": "contact.html"
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "Let's Build Something",
+        "subheadline": "Tell us about your business and we'll get back to you within 24 hours."
+      },
+      "formAction": "https://formspree.io/f/YOUR_FORM_ID",
+      "serviceAreaDescription": "We work with local businesses in the greater area. Whether you're a coffee shop downtown or a landscaper serving the suburbs, we'd love to help you get online."
+    }
+  },
+  "seo": {
+    "siteTitle": "LocalSite Co",
+    "titleSuffix": " | LocalSite Co",
+    "metaDescription": "Professional websites for local businesses. Fast, affordable, and built to help you get found online. Starting at $299.",
+    "ogImage": "",
+    "schemaType": "ProfessionalService",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "google": ""
+    }
+  }
+}

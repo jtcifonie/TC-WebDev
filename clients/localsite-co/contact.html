@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | LocalSite Co</title>
+  <meta name="description" content="Get in touch with LocalSite Co. Tell us about your business and we'll get back to you within 24 hours.">
+  <meta property="og:title" content="Contact | LocalSite Co">
+  <meta property="og:description" content="Tell us about your business and we'll get back to you within 24 hours.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="nav-overlay" aria-hidden="true"></div>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Local<span>Site</span> Co</a>
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+        <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+        <li role="none"><a href="portfolio.html" role="menuitem">Portfolio</a></li>
+        <li role="none"><a href="about.html" role="menuitem">About</a></li>
+        <li role="none"><a href="contact.html" role="menuitem" class="active btn btn-primary btn-sm">Get a Quote</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Let's Build Something</h1>
+      <p>Tell us about your business and we'll get back to you within 24 hours.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section-dark">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Form -->
+          <div class="animate-on-scroll">
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-form>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="John Smith" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="john@yourbusiness.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="(555) 123-4567">
+              </div>
+
+              <div class="form-group">
+                <label for="business_type">What type of business do you have?</label>
+                <select id="business_type" name="business_type" class="form-control">
+                  <option value="" disabled selected>Select one...</option>
+                  <option value="restaurant-cafe">Restaurant / Cafe / Coffee Shop</option>
+                  <option value="trades-services">Trades & Services (plumber, landscaper, etc.)</option>
+                  <option value="salon-spa">Salon / Spa / Barber</option>
+                  <option value="retail">Retail / Shop</option>
+                  <option value="professional">Professional Services (lawyer, accountant, etc.)</option>
+                  <option value="health-wellness">Health & Wellness (dentist, chiropractor, etc.)</option>
+                  <option value="venue-events">Venue / Events</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="current_website">Current Website URL <span style="color: var(--text-muted); font-weight: 400;">(if you have one)</span></label>
+                <input type="url" id="current_website" name="current_website" class="form-control" placeholder="https://yourbusiness.com">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Tell us about your project</label>
+                <textarea id="message" name="message" class="form-control" placeholder="What are you looking for? A new site from scratch? A rebuild of your current one? Any details help us give you a better estimate." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg w-full">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Info Sidebar -->
+          <div class="animate-on-scroll">
+            <div class="contact-info mb-12">
+              <h3>Direct Contact</h3>
+              <p>Prefer to reach out directly? We're here.</p>
+              <p style="margin-top: 1.5rem;">
+                <strong style="color: var(--text-light); display: block; margin-bottom: 0.25rem;">Phone</strong>
+                <a href="tel:+15550000000">(555) 000-0000</a>
+              </p>
+              <p style="margin-top: 1rem;">
+                <strong style="color: var(--text-light); display: block; margin-bottom: 0.25rem;">Email</strong>
+                <a href="mailto:hello@localsite.co">hello@localsite.co</a>
+              </p>
+              <p style="margin-top: 1rem;">
+                <strong style="color: var(--text-light); display: block; margin-bottom: 0.25rem;">Hours</strong>
+                Monday – Friday, 9 AM – 5 PM
+              </p>
+            </div>
+
+            <div class="contact-info">
+              <h3>Service Area</h3>
+              <p>We work with local businesses in the greater area. Whether you're a coffee shop downtown or a landscaper serving the suburbs, we'd love to help you get online.</p>
+            </div>
+
+            <div class="contact-info mt-12" style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 0.75rem;">
+              <h3 style="font-size: var(--text-base); margin-bottom: 0.5rem;">Not sure which package?</h3>
+              <p>No worries — just describe what you need and we'll recommend the best fit. No commitment required.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">Local<span>Site</span> Co</div>
+          <p>Professional websites for local businesses. Fast, affordable, and built to help you get found online.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="tel:+15550000000">(555) 000-0000</a>
+          <a href="mailto:hello@localsite.co">hello@localsite.co</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year></span> LocalSite Co. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

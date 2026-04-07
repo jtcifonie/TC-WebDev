@@ -1,0 +1,250 @@
+{
+  "$schema": "content-schema",
+  "kit": "trades-services",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "phone": "",
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": [
+      { "days": "Monday - Friday", "hours": "7:00 AM - 5:00 PM" },
+      { "days": "Saturday", "hours": "8:00 AM - 2:00 PM" },
+      { "days": "Sunday", "hours": "Closed" }
+    ],
+    "emergencyService": {
+      "available": false,
+      "phone": "",
+      "hours": "",
+      "surchargeNote": ""
+    },
+    "serviceArea": {
+      "description": "",
+      "zones": [
+        {
+          "name": "",
+          "cities": [],
+          "note": ""
+        }
+      ]
+    },
+    "yearEstablished": "",
+    "licenseNumber": "",
+    "licenseType": "",
+    "insuranceInfo": {
+      "insured": false,
+      "bonded": false,
+      "description": ""
+    }
+  },
+  "brand": {
+    "primaryColor": "#1E40AF",
+    "secondaryColor": "#15803D",
+    "accentColor": "#F59E0B",
+    "bgLight": "#F8FAFC",
+    "bgDark": "#0F172A",
+    "bgSurface": "#1E293B",
+    "textDark": "#0F172A",
+    "textLight": "#F8FAFC",
+    "textMuted": "#64748B",
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "logoUrl": "",
+    "faviconUrl": ""
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "secondaryCtaText": "",
+        "secondaryCtaLink": "",
+        "backgroundImage": ""
+      },
+      "servicesOverview": [
+        {
+          "icon": "",
+          "title": "",
+          "description": "",
+          "link": ""
+        }
+      ],
+      "whyChooseUs": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ],
+      "testimonials": [
+        {
+          "name": "",
+          "location": "",
+          "text": "",
+          "rating": 5,
+          "service": ""
+        }
+      ],
+      "serviceArea": {
+        "headline": "",
+        "description": "",
+        "mapEmbed": ""
+      }
+    },
+    "services": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "serviceCards": [
+        {
+          "title": "",
+          "description": "",
+          "image": "",
+          "features": [],
+          "priceRange": "",
+          "ctaText": "",
+          "ctaLink": ""
+        }
+      ],
+      "processSteps": [
+        {
+          "step": 1,
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "story": {
+        "headline": "",
+        "paragraphs": [],
+        "image": ""
+      },
+      "team": [
+        {
+          "name": "",
+          "role": "",
+          "bio": "",
+          "image": "",
+          "certifications": []
+        }
+      ],
+      "values": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "gallery": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "categories": [
+        {
+          "name": "",
+          "slug": ""
+        }
+      ],
+      "projects": [
+        {
+          "title": "",
+          "category": "",
+          "description": "",
+          "beforeImage": "",
+          "afterImage": "",
+          "additionalImages": [],
+          "location": ""
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "formAction": "",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": false
+        },
+        {
+          "name": "service_needed",
+          "label": "Service Needed",
+          "type": "select",
+          "required": true,
+          "options": []
+        },
+        {
+          "name": "urgency",
+          "label": "How urgent is this?",
+          "type": "select",
+          "required": false,
+          "options": [
+            "Not urgent - just getting quotes",
+            "Within the next week",
+            "Within 24 hours",
+            "Emergency - need help now"
+          ]
+        },
+        {
+          "name": "address",
+          "label": "Service Address",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "message",
+          "label": "Describe the job",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "mapEmbed": "",
+      "serviceAreaDescription": ""
+    }
+  },
+  "seo": {
+    "siteTitle": "",
+    "titleSuffix": "",
+    "metaDescription": "",
+    "ogImage": "",
+    "schemaType": "HomeAndConstructionBusiness",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "google": "",
+      "nextdoor": "",
+      "yelp": ""
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "food-beverage",
+  "name": "Food & Beverage",
+  "description": "For restaurants, coffee shops, bakeries, bars, breweries, food trucks, juice bars, and catering companies",
+  "targetBusinesses": [
+    "coffee shop",
+    "restaurant",
+    "bakery",
+    "bar",
+    "brewery",
+    "food truck",
+    "juice bar",
+    "catering company",
+    "cafe",
+    "pizzeria",
+    "ice cream shop",
+    "deli"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        "hero",
+        "featured-items",
+        "about-preview",
+        "testimonials",
+        "hours-location",
+        "cta"
+      ]
+    },
+    {
+      "file": "menu.html",
+      "title": "Menu",
+      "sections": [
+        "page-hero",
+        "menu-categories",
+        "specials"
+      ]
+    },
+    {
+      "file": "about.html",
+      "title": "About",
+      "sections": [
+        "page-hero",
+        "story",
+        "team",
+        "values",
+        "cta"
+      ]
+    },
+    {
+      "file": "gallery.html",
+      "title": "Gallery",
+      "sections": [
+        "page-hero",
+        "gallery-grid",
+        "cta"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact",
+      "sections": [
+        "page-hero",
+        "contact-form",
+        "map-embed",
+        "hours",
+        "delivery-info"
+      ]
+    }
+  ],
+  "designGuidelines": {
+    "tone": "Warm, inviting, appetizing. Should feel like stepping into a favorite neighborhood spot.",
+    "imagery": "Food photography is essential. Close-up shots of dishes, drinks, and ingredients. Lifestyle photos of the space and people enjoying the experience. Avoid sterile stock photos.",
+    "colorAdvice": "Rich earthy tones: deep espresso browns, warm terracotta, sage greens, and cream. A warm accent (amber, burnt orange, rich red) adds appetite appeal. Dark backgrounds make food photography pop."
+  }
+}

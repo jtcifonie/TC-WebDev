@@ -1,0 +1,75 @@
+{
+  "id": "retail-shop",
+  "name": "Retail & Shop",
+  "description": "For brick-and-mortar retail shops that want to showcase their products, brand story, and in-store experience",
+  "targetBusinesses": [
+    "boutique",
+    "hardware store",
+    "pet store",
+    "gift shop",
+    "florist",
+    "bookstore",
+    "thrift store",
+    "toy store",
+    "home goods store",
+    "specialty food shop"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        "hero",
+        "featured-products",
+        "about-preview",
+        "testimonials",
+        "hours-location",
+        "cta"
+      ]
+    },
+    {
+      "file": "products.html",
+      "title": "Products",
+      "sections": [
+        "page-hero",
+        "product-categories",
+        "featured-brands"
+      ]
+    },
+    {
+      "file": "about.html",
+      "title": "About",
+      "sections": [
+        "page-hero",
+        "story",
+        "team",
+        "values",
+        "cta"
+      ]
+    },
+    {
+      "file": "gallery.html",
+      "title": "Gallery",
+      "sections": [
+        "page-hero",
+        "gallery-grid",
+        "cta"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact",
+      "sections": [
+        "page-hero",
+        "contact-form",
+        "map-embed",
+        "hours"
+      ]
+    }
+  ],
+  "designGuidelines": {
+    "tone": "Curated, inviting, local charm. Feels like stepping into a well-loved shop, not scrolling a catalog.",
+    "imagery": "Product photography is central. Lifestyle shots of the shop interior, close-ups of merchandise, and candid customer moments. Avoid generic stock. Show the real space.",
+    "colorAdvice": "Warm palettes (terracotta, cream, sage, mustard) suit most shops. Vibrant accents (coral, teal, berry) work for gift shops and florists. Earth tones ground hardware and bookstores. Let the product photography provide the color energy."
+  }
+}

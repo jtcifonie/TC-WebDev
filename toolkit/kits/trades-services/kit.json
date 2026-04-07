@@ -1,0 +1,75 @@
+{
+  "id": "trades-services",
+  "name": "Trades & Services",
+  "description": "For tradespeople and home service providers who need a trustworthy, job-winning online presence",
+  "targetBusinesses": [
+    "plumber",
+    "landscaper",
+    "mechanic",
+    "cleaner",
+    "electrician",
+    "roofer",
+    "painter",
+    "HVAC technician"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        "hero",
+        "services-overview",
+        "why-choose-us",
+        "testimonials",
+        "service-area",
+        "cta"
+      ]
+    },
+    {
+      "file": "services.html",
+      "title": "Services",
+      "sections": [
+        "page-hero",
+        "service-cards",
+        "process-steps",
+        "cta"
+      ]
+    },
+    {
+      "file": "about.html",
+      "title": "About",
+      "sections": [
+        "page-hero",
+        "story",
+        "team",
+        "values",
+        "cta"
+      ]
+    },
+    {
+      "file": "gallery.html",
+      "title": "Gallery",
+      "sections": [
+        "page-hero",
+        "gallery-grid",
+        "cta"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact",
+      "sections": [
+        "page-hero",
+        "contact-form",
+        "map-embed",
+        "hours",
+        "service-area"
+      ]
+    }
+  ],
+  "designGuidelines": {
+    "tone": "Trustworthy, dependable, experienced. Straightforward language that builds confidence. No jargon-heavy or overly corporate copy.",
+    "imagery": "Before/after project photos, on-the-job action shots, uniformed team photos. Authentic work imagery over stock photos.",
+    "colorAdvice": "Blues and greens convey trust and reliability. A strong accent (orange, yellow) draws attention to CTAs. Light backgrounds keep the site approachable; dark headers ground the page."
+  }
+}

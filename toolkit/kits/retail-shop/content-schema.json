@@ -1,0 +1,240 @@
+{
+  "$schema": "content-schema",
+  "kit": "retail-shop",
+  "business": {
+    "name": "",
+    "tagline": "",
+    "phone": "",
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "",
+      "state": "",
+      "zip": ""
+    },
+    "hours": [
+      { "days": "Monday - Friday", "hours": "10:00 AM - 6:00 PM" },
+      { "days": "Saturday", "hours": "10:00 AM - 5:00 PM" },
+      { "days": "Sunday", "hours": "Closed" }
+    ],
+    "yearEstablished": "",
+    "shopType": ""
+  },
+  "brand": {
+    "primaryColor": "#B45309",
+    "secondaryColor": "#92400E",
+    "accentColor": "#D97706",
+    "bgLight": "#FFFBEB",
+    "bgSurface": "#FEF3C7",
+    "textDark": "#1C1917",
+    "textMuted": "#78716C",
+    "fontHeading": "DM Sans",
+    "fontBody": "Inter",
+    "logoUrl": "",
+    "faviconUrl": ""
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "",
+        "subheadline": "",
+        "ctaText": "",
+        "ctaLink": "",
+        "secondaryCtaText": "",
+        "secondaryCtaLink": "",
+        "backgroundImage": ""
+      },
+      "featuredProducts": [
+        {
+          "image": "",
+          "title": "",
+          "description": "",
+          "price": "",
+          "category": "",
+          "badge": ""
+        }
+      ],
+      "aboutPreview": {
+        "headline": "",
+        "text": "",
+        "image": "",
+        "ctaText": "",
+        "ctaLink": ""
+      },
+      "testimonials": [
+        {
+          "name": "",
+          "text": "",
+          "rating": 5
+        }
+      ],
+      "hoursLocation": {
+        "headline": "",
+        "mapEmbedUrl": "",
+        "parkingNote": ""
+      }
+    },
+    "products": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "productCategories": [
+        {
+          "name": "",
+          "description": "",
+          "image": "",
+          "featured": false
+        }
+      ],
+      "featuredBrands": [
+        {
+          "name": "",
+          "description": "",
+          "logoUrl": "",
+          "websiteUrl": ""
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "story": {
+        "headline": "",
+        "paragraphs": [],
+        "image": ""
+      },
+      "team": [
+        {
+          "name": "",
+          "role": "",
+          "bio": "",
+          "image": ""
+        }
+      ],
+      "values": [
+        {
+          "icon": "",
+          "title": "",
+          "description": ""
+        }
+      ]
+    },
+    "gallery": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "galleryGrid": [
+        {
+          "image": "",
+          "caption": "",
+          "category": ""
+        }
+      ]
+    },
+    "contact": {
+      "hero": {
+        "headline": "",
+        "subheadline": ""
+      },
+      "formAction": "",
+      "formFields": [
+        {
+          "name": "name",
+          "label": "Your Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone Number",
+          "type": "tel",
+          "required": false
+        },
+        {
+          "name": "subject",
+          "label": "What can we help with?",
+          "type": "select",
+          "required": false,
+          "options": [
+            "Product inquiry",
+            "Special order",
+            "Event booking",
+            "Gift cards",
+            "General question"
+          ]
+        },
+        {
+          "name": "message",
+          "label": "Your Message",
+          "type": "textarea",
+          "required": true
+        }
+      ],
+      "mapEmbedUrl": ""
+    }
+  },
+  "retail": {
+    "productCategories": [
+      {
+        "name": "",
+        "description": "",
+        "image": ""
+      }
+    ],
+    "featuredBrands": [
+      {
+        "name": "",
+        "description": "",
+        "logoUrl": "",
+        "websiteUrl": ""
+      }
+    ],
+    "events": [
+      {
+        "name": "",
+        "date": "",
+        "time": "",
+        "description": "",
+        "image": "",
+        "recurring": false
+      }
+    ],
+    "giftCards": {
+      "available": false,
+      "denominations": [],
+      "purchaseNote": "",
+      "image": ""
+    },
+    "loyaltyProgram": {
+      "available": false,
+      "name": "",
+      "description": "",
+      "perks": [],
+      "signupNote": ""
+    },
+    "specialServices": []
+  },
+  "seo": {
+    "siteTitle": "",
+    "titleSuffix": "",
+    "metaDescription": "",
+    "ogImage": "",
+    "schemaType": "Store",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "tiktok": "",
+      "google": ""
+    }
+  }
+}

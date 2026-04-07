@@ -1,0 +1,76 @@
+{
+  "id": "venues-events",
+  "name": "Venues & Events",
+  "description": "For wedding venues, gyms, yoga studios, dance studios, event halls, community centers, and coworking spaces",
+  "targetBusinesses": [
+    "wedding venue",
+    "event hall",
+    "banquet hall",
+    "gym",
+    "fitness center",
+    "yoga studio",
+    "dance studio",
+    "community center",
+    "coworking space",
+    "conference center",
+    "retreat center"
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        "hero",
+        "spaces-overview",
+        "amenities",
+        "testimonials",
+        "cta"
+      ]
+    },
+    {
+      "file": "spaces.html",
+      "title": "Spaces",
+      "sections": [
+        "page-hero",
+        "space-cards",
+        "capacity-info",
+        "amenities-list"
+      ]
+    },
+    {
+      "file": "gallery.html",
+      "title": "Gallery",
+      "sections": [
+        "page-hero",
+        "gallery-grid",
+        "virtual-tour-link"
+      ]
+    },
+    {
+      "file": "pricing.html",
+      "title": "Pricing",
+      "sections": [
+        "page-hero",
+        "pricing-packages",
+        "add-ons",
+        "faq"
+      ]
+    },
+    {
+      "file": "contact.html",
+      "title": "Contact",
+      "sections": [
+        "page-hero",
+        "contact-form",
+        "availability-note",
+        "map-embed",
+        "hours"
+      ]
+    }
+  ],
+  "designGuidelines": {
+    "tone": "Aspirational, elegant, spacious. Let the venue sell itself through imagery and breathing room.",
+    "imagery": "Venue photography is critical. Use wide-angle shots that show scale, natural light, and atmosphere. Lifestyle shots of real events build trust. Avoid cluttered compositions.",
+    "colorAdvice": "Warm neutrals (ivory, champagne, taupe) paired with a rich accent (deep plum, forest green, or matte gold) convey elegance. Dark backgrounds work well for evening venues; lighter palettes suit daytime or outdoor spaces. Keep layouts clean so images breathe."
+  }
+}
